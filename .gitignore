@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment files
+.env
+.env.*
+
+# Streamlit
+*.log
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Generated artifacts
+grafico_temp.png
+*.png
+*.jpg
+*.jpeg
+
+# Cache files
+cache_*.json
+cache_*.txt
+cache_*.png
+grafico_*.png
+cache_chat_*.json
+cache_dic_*.txt
